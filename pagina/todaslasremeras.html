@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online</title>
+
+    <link rel="stylesheet" href="todaslasremeras.css" />
+  </head>
+  <body>
+    <script src="todaslasremeras.js"></script>
+    <div id="arribacabeza">
+      <a href="contacto.html"> <button class="botones">Contactanos</button></a>
+
+      <button class="botones" onclick="toggleMenu()">Mi cuenta</button>
+      <div id="menues" style="display: none; height: 60px">
+        <a href="INICIODESESION.html">
+          <button class="botones2">Inicio de sesion</button></a
+        >
+        <p></p>
+        <a href="Registro.html"> <button class="botones2">Registro</button></a>
+      </div>
+    </div>
+    <header>
+    
+      <div>
+         <button style="background-color: #000000; border: none">     
+      <a href="index.php">       
+          <img  id="logo" src="imagenes/eleven"  alt="">
+      </a>
+        </button>
+
+        </div>
+  <div class="controls"></div>
+    
+    </header>
+
+
+<script src="todaslasremeras.js"></script>
+
+<div id="titulo1">
+<center>Todas Las Camisetas</center>
+</div>
+
+  <div class="controls " style="margin-top: 4%; margin-bottom: 1%;">
+    <label id="T">
+      Busca tu camiseta:
+      <input type="text" id="search" placeholder="Escribí el nombre..." />
+    </label>
+
+    <label id="T1">
+      Ordenar por nombre:
+      <select id="sortName"> 
+        <option value="az" id="a-z">A → Z</option>
+        <option value="za">Z → A</option>
+      </select>
+    </label>
+
+    <label id="T2">
+      Ordenar por precio:
+      <select id="sortPrice"> 
+        <option value="asc">Menor a mayor</option>
+        <option value="desc">Mayor a menor</option>
+      </select>
+    </label>
+  </div>
+
+
+
+  <div id="products" class="products">
+  
+
+ 
+      <article class="card">
+        <img class="thumb"
+          src="https://acdn-us.mitiendanube.com/stores/002/872/034/products/a3dd11be-cdbf3ad585ea065fd917160497905367-640-0.jpg"
+          alt="Camiseta barca 2009"
+        />
+        <p class="name"> Real Madrid 2010</p>
+        <p class="price">$55,000</p>
+        <a href="rm1.html">
+          <button class="botoncomprar">Comprar</button>
+        </a>
+      </article>
+
+      <article class="card">
+        <img class="thumb"
+          src="https://acdn-us.mitiendanube.com/stores/002/872/034/products/b8df1b941-cf18ef09ebdd4348ac16776217572559-640-0.jpg"
+          alt="Camiseta barca 2009"
+        />
+        <p class="name"> Liverpool Titular 2007</p>
+        <p class="price">$50,900</p>
+        <a href="liv1.html">
+          <button class="botoncomprar">Comprar</button>
+        </a>
+      
+      <article class="card">
+        <img class="thumb"
+          src="imagenes/remera Francia 1998.jpg"
+          alt="Camiseta Francia 1998"
+        />
+        <p class="name">Francia 1998</p>
+        <p class="price">$80,000</p>
+        <a href="fra8.html">
+          <button class="botoncomprar">Comprar</button>
+        </a>
+      </article>
+      <article class="card">
+        <img class="thumb"
+          src="imagenes/remera mutd 2008.jpg"
+          alt="Camiseta Man united 2008"
+        />
+        <p class="name"> Manchester United 2008</p>
+        <p class="price">$54,000</p>
+        <a href="remera12.html">
+          <button class="botoncomprar">Comprar</button>
+        </a>
+      </article>
+ 
+
+
+  </div>
+
+ 
+
+
+    <footer class="footer" >
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h4>CATEGORIAS</h4>
+          <ul>
+            <a
+              href="INDEX.HTML"
+              style="color: white; font-family: 'Trebuchet MS'; font-size: 15px"
+            >
+              <li>Inicio</li></a
+            >
+            <a
+              href="Registro.html"
+              style="color: white; font-family: 'Trebuchet MS'; font-size: 15px"
+            >
+              <li>Registro</li></a
+            >
+            <button
+              id="abrirModal"
+              style="
+                padding: 0;
+                border: none;
+                background-color: #111;
+                color: white;
+                font-family: 'Trebuchet MS';
+                font-size: 15px;
+              "
+            >
+              Calificar nuestra pagina
+            </button>
+
+            <div class="modal" id="modal">
+              <div class="modal-contenido">
+                <span id="cerrarModal" class="cerrar">&times;</span>
+                <h2 style="color: black">Calificá tu experiencia</h2>
+                <div class="estrellas" id="estrellas">
+                  <input
+                    type="radio"
+                    name="estrella"
+                    id="estrella5"
+                    value="5"
+                  /><label for="estrella5">★</label>
+                  <input
+                    type="radio"
+                    name="estrella"
+                    id="estrella4"
+                    value="4"
+                  /><label for="estrella4">★</label>
+                  <input
+                    type="radio"
+                    name="estrella"
+                    id="estrella3"
+                    value="3"
+                  /><label for="estrella3">★</label>
+                  <input
+                    type="radio"
+                    name="estrella"
+                    id="estrella2"
+                    value="2"
+                  /><label for="estrella2">★</label>
+                  <input
+                    type="radio"
+                    name="estrella"
+                    id="estrella1"
+                    value="1"
+                  /><label for="estrella1">★</label>
+                </div>
+              </div>
+            </div>
+
+            <script>
+              const modal = document.getElementById("modal");
+              const estrellas = document.getElementById("estrellas");
+
+              document.getElementById("abrirModal").onclick = () =>
+                (modal.style.display = "flex");
+              document.getElementById("cerrarModal").onclick = () =>
+                (modal.style.display = "none");
+              window.onclick = (e) => {
+                if (e.target === modal) modal.style.display = "none";
+              };
+
+              // Ocultar modal al seleccionar una estrella
+              estrellas.addEventListener("click", (e) => {
+                if (e.target.tagName === "INPUT") {
+                  modal.style.display = "none";
+                  console.log("Calificación seleccionada:", e.target.value); // opcional
+                }
+              });
+            </script>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>NUESTROS LOCALES</h4>
+          <ul>
+            <li>Av eden 115</li>
+            <li>Av España 777</li>
+            <li>Horarios:</li>
+            <li>De 9:30 a 13:30</li>
+            <li>De 17 a 21</li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>CONTACTOS</h4>
+          <ul>
+            <li>CamisetasCL@gmail.com</li>
+
+            <li>3548-433100</li>
+
+            <li>3548-406797</li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>MANTENETE AL DÍA</h4>
+          <p>Seguinos es nuestras redes sociales</p>
+
+          <div class="footer-images">
+            <a href="#" class="footer-images">
+              <img
+                style="padding-left: 0px; width: 40px"
+                src="imagenes/wsp ig.png"
+                alt="logo wsp"
+            /></a>
+            <a href="#" class="footer-images">
+              <img
+                class="footer-images"
+                src="imagenes/logo ig.png"
+                alt="logo ig"
+            /></a>
+            <a href="#" class="footer-images"
+              ><img
+                class="footer-images"
+                src="imagenes/tiktok logo.png"
+                alt="logo tiktok"
+            /></a>
+            <a href="#" class="footer-images">
+              <img
+                class="footer-images"
+                src="imagenes/x logo.png"
+                alt="logo tw"
+            /></a>
+            <a href="#" class="footer-images">
+              <img
+                class="footer-images"
+                src="imagenes/yt logo.png"
+                alt="logo yt"
+            /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <ul>
+          <li>Términos y Condiciones</li>
+          <li>Política de privacidad</li>
+        </ul>
+        <p>©Camisetas Clasicas, 2025. Todos los derechos reservados</p>
+      </div>
+    </footer>
+</html>

@@ -1,0 +1,187 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camiseta Manchester 1991</title>
+  <link rel="stylesheet" href="remera.css">
+</head>
+<body>
+ <div id="arribacabeza">
+   <a href="Registro.html"> <button class="botones">Mi cuenta</button></a>
+
+      <button class="botones">Contactanos</button>
+    </div>
+    <header>
+       <div>
+         <button style="background-color: #000000; border: none">     
+      <a href="index.php">       
+          <img  id="logo" src="imagenes/eleven"  alt="">
+      </a>
+        </button>
+
+        </div>
+     
+
+ 
+    </header>
+
+
+<div style="margin-top: 100px; ">
+  <div class="producto">
+    <div class="galeria">
+      <div class="miniaturas">
+        <img src="imagenes/remera del liverpool 2007.jpg" alt="miniatura" class="thumb">
+        <img src="imagenes/remera del liverpool 2007(aTRAS).jpg" alt="miniatura" class="thumb">
+        <img src="imagenes/remera del liverpool 2007(COSTADO).jpg" alt="miniatura" class="thumb">
+      
+      </div>
+      <div class="imagen-principal">
+        <img id="main-image" src="imagenes/remera del liverpool 2007.jpg" alt="camiseta principal">
+      </div>
+    </div>
+
+    <div class="detalle">
+        <p class="precio">Camiseta de Alemania 1994</p>
+      <p class="precio">$54.999,00</p>
+      <p class="cuotas">12 cuotas de $4.600,00</p>
+    
+
+      <div class="talles">
+        <label>Talle:</label>
+        <button class="btn">S</button>
+        <button class="btn">M</button>
+        <button class="btn">L</button>
+        <button class="btn">XL</button>
+        <button class="btn">XXL</button>
+      </div>
+
+      <div class="cantidad">
+        <button class="btn">-</button>
+        <input type="text" value="1">
+        <button class="btn">+</button>
+      </div>
+
+      <button class="agregar">Agregar al carrito</button>
+
+      <div class="info-extra">
+        <p> Medios de envío</p>
+        <img class="img" src="imagenes/correo arg.png" alt="">
+        <img class="img" src="imagenes/correo andreani.jpg" alt="">
+      </div>
+    </div>
+  </div>
+</div>
+  <script>
+    const miniaturas = document.querySelectorAll('.thumb');
+    const mainImage = document.getElementById('main-image');
+
+    miniaturas.forEach(img => {
+      img.addEventListener('click', () => {
+        mainImage.src = img.src;
+        miniaturas.forEach(min => min.classList.remove('selected'));
+        img.classList.add('selected');
+      });
+    });
+
+    miniaturas[0].classList.add('selected');
+  </script>
+</body>
+
+
+<footer class="footer">
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h4>CATEGORIAS</h4>
+        <ul>
+        <a href="#" style="color: white; font-family: 'Trebuchet MS'; font-size: 15px;">  <li>Inicio</li></a>
+        <a href="Registro.html" style="color: white; font-family: 'Trebuchet MS';font-size: 15px;">  <li>Registro</li></a>
+       <button id="abrirModal" style="padding: 0; border: none; background-color: #000000; color: white; font-family: 'Trebuchet MS';font-size: 15px;">Calificar nuestra pagina</button>
+
+  <div class="modal" id="modal">
+    <div class="modal-contenido">
+      <span id="cerrarModal" class="cerrar">&times;</span>
+      <h2 style="color: black;">Calificá tu experiencia</h2>
+      <div class="estrellas" id="estrellas">
+        <input type="radio" name="estrella" id="estrella5" value="5"><label for="estrella5">★</label>
+        <input type="radio" name="estrella" id="estrella4" value="4"><label for="estrella4">★</label>
+        <input type="radio" name="estrella" id="estrella3" value="3"><label for="estrella3">★</label>
+        <input type="radio" name="estrella" id="estrella2" value="2"><label for="estrella2">★</label>
+        <input type="radio" name="estrella" id="estrella1" value="1"><label for="estrella1">★</label>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById("modal");
+    const estrellas = document.getElementById("estrellas");
+
+    document.getElementById("abrirModal").onclick = () => modal.style.display = "flex";
+    document.getElementById("cerrarModal").onclick = () => modal.style.display = "none";
+    window.onclick = e => { if (e.target === modal) modal.style.display = "none"; };
+
+    // Ocultar modal al seleccionar una estrella
+    estrellas.addEventListener("click", e => {
+      if (e.target.tagName === "INPUT") {
+        modal.style.display = "none";
+        console.log("Calificación seleccionada:", e.target.value); // opcional
+      }
+    });
+  </script>
+
+        
+        
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>NUESTROS LOCALES</h4>
+        <ul>
+        <li>Av eden 115</li>
+        <li>Av España 777</li>
+        <li>Horarios:</li>
+        <li>De 9:30 a 13:30</li>
+        <li>De 17 a 21</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>CONTACTOS</h4>
+        <ul>
+          <li >CamisetasCL@gmail.com</li>
+   
+          <li>3548-433100</li>
+
+          <li>3548-406797</li>
+          
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>MANTENETE AL DÍA</h4>
+        <p>Seguinos es nuestras redes sociales</p>
+       
+ 
+         
+       
+        <div class="footer-images">
+        <a href="#" class="footer-images">  <img style="padding-left: 0px; width:40px ;" src="imagenes/wsp ig.png" alt="logo wsp"></a>
+      <a href="#" class="footer-images">    <img class="footer-images" src="imagenes/logo ig.png" alt="logo ig"></a>
+          <a href="#" class="footer-images"><img class="footer-images" src="imagenes/tiktok logo.png" alt="logo tiktok"></a>
+         <a href="#" class="footer-images">    <img class="footer-images" src="imagenes/x logo.png" alt="logo tw"></a>
+          <a href="#" class="footer-images"> <img class="footer-images" src="imagenes/yt logo.png" alt="logo yt"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <ul>
+        <li>Términos y Condiciones</li>
+        <li>Política de privacidad</li>
+       
+      </ul>
+      <p>©Camisetas Clasicas, 2025. Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+
+</html>

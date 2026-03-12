@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="Registro.css" />
+  </head>
+  
+ 
+<body>
+
+
+   
+  <div class="fondo">
+  
+
+<div id="arribacabeza">
+      <button class="botones" >Mi Cuenta</button>
+
+     <a href="contacto.html"> <button class="botones">Contactanos</button></a>
+    </div>
+    <header>
+      <div>
+         <a href="index.php">
+          <button style="background-color: #000000; border: none">
+         
+            <img id="logo" src="imagenes/123.png" alt="" />
+    
+        </button>
+      </a>
+        </div>
+
+     
+
+ 
+    </header>
+
+
+
+  <div id="form-container">
+	<p id="title">Registro</p>
+
+
+     <form action="registro.php" class="form-container"  method="POST">
+		<div class="input-group">
+			<label for="username">Nombre </label>
+			<input type="text" name="nombre" id="Nombre" placeholder="" required>
+		</div>
+		
+<div class="input-group">
+			<label for="username">Apellido</label>
+			<input type="text" name="apellido" id="username" placeholder="" required>
+		
+		</div>
+
+
+    <div class="input-group">
+			<label for="gmail">E-mail</label>
+			<input type="text" name="email" id="Gail" placeholder="" required >
+		
+		</div>
+    	
+    <div class="input-group">
+			<label for="date">Fecha de nacimiento</label>
+			<input type="date" name="fecha_de_nacimiento" id="username" placeholder="" required>
+		</div>
+
+    <div class="input-group">
+			<label for="Contraseña">Contraseña</label>
+			<input type="text" name="contrasena" id="contraseña" placeholder="" required>
+		</div>
+
+    <div class="input-group">
+			<label for="Contraseña2">Repetir contraseña</label>
+			<input type="text" name="rep_contrasena" id="Contraseña2" placeholder="" required>
+		</div>
+   
+		<a href="INICIODESESION.html"><button class="submit" id="sign" >  
+    Ingresar
+    </button>
+</a>
+	</form>
+	<p class="signup">Ya tienes una cuenta?
+		<a rel="noopener noreferrer" href="INICIODESESION.html" class="">Iniciar sesion</a>
+	</p>
+
+
+
+</div>
+
+
+</body>
+
+
+ 
+
+
+</html>

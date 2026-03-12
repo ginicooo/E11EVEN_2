@@ -1,0 +1,435 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#arribacabeza {
+  height: 5px;
+  padding-left: 80%;
+
+  background-color: #000000;
+}
+.botones {
+  margin-top: 5%;
+  padding-left: 5%;
+  padding-right: 5%;
+  font-size: 20px;
+  font-family: "Trebuchet MS";
+  border: none;
+  color: white;
+  background-color: #000000;
+}
+
+.botones2 {
+  margin-left: 43%;
+
+  font-size: 18px;
+  font-family: "Trebuchet MS";
+  border: none;
+  color: white;
+  background-color: #000000;
+
+  padding-top: 2%;
+}
+
+header {
+  overflow: hidden;
+  margin-top: 0%;
+  padding-top: 0%;
+  display: flex;
+  font-family: "Trebuchet MS";
+  background-color: #000000;
+
+  width: 100%;
+  border: 0%;
+  margin: 0%;
+  padding: 0%;
+  margin-bottom: 0%;
+}
+.search-bar {
+  margin-left: 55%;
+  margin-top: 7%;
+  height: 5%;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid white; /* Un solo subrayado compartido */
+  max-width: 500px;
+  width: 350px;
+  padding: 4px 0;
+}
+
+.search-bar input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: white;
+  font-weight: bold;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+#logo {
+  margin-top: 0%;
+  height: 150px;
+  width: 180px;
+  margin-left: 10%;
+  margin-right: 0;
+}
+
+.cart-button {
+  margin-top: 5px;
+  margin-left: 5%;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-button {
+  margin-top: 63px;
+  margin-left: 3%;
+
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 35px;
+  width: 40px;
+  padding: 4px;
+}
+
+.menu-button .bar {
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 2px;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  background-color: #cfcaca;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  background-color: #cfcaca;
+}
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  background-color: #cfcaca;
+}
+
+.product-card {
+  background-color: #cfcaca;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 300px;
+  border: none;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  width: 100%;
+  height: 300px;
+  border-bottom: 2px solid black;
+  border-radius: 10px 10px 0 0;
+}
+
+#titulo1 {
+  margin-top: 5%;
+  color: rgb(0, 0, 0);
+  margin-left: 25px;
+  font-family: "Trebuchet MS";
+  font-size: 35px;
+  font-weight: bold;
+}
+.card {
+  background-color: #cfcaca;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 300px;
+  border: none;
+  transition: transform 0.2s;
+}
+
+#T1 {
+  font-family: "Trebuchet MS";
+  margin-left: 8%;
+  font-size: 17px;
+}
+
+#T2 {
+  font-family: "Trebuchet MS";
+  font-size: 17px;
+  margin-left: 3%;
+}
+
+#T {
+  font-family: "Trebuchet MS";
+  font-size: 20px;
+  margin-left: 10%;
+}
+#search {
+  width: 15%;
+  border-left: none;
+  border-top: none;
+  border-right: none;
+  border-bottom: 2px solid white;
+  font-family: "Trebuchet MS";
+  background-color: #cfcaca;
+}
+
+#sortPrice {
+  border-radius: 5%;
+  border: none;
+  height: 50%;
+  width: 10%;
+}
+
+#sortName {
+  border-radius: 5%;
+  border: none;
+  height: 10%;
+  width: 10%;
+}
+
+.a-z {
+  font-family: "Trebuchet MS";
+  background-color: black;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  border-bottom: 2px solid black;
+  border-radius: 10px 10px 0 0;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #000000;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 18px;
+  color: rgb(0, 0, 0);
+}
+
+.f1 {
+  border: none;
+  background-color: #cfcaca;
+}
+
+#filtros {
+  margin-top: 5%;
+
+  gap: 150px;
+  margin-bottom: 5%;
+  background-color: #cfcaca;
+}
+
+.botoncomprar {
+  background: #e6e1e1;
+  color: black;
+  border: none;
+  width: 100%;
+  padding: 0.5rem;
+  font-weight: bold;
+
+  border-radius: 5px;
+  margin-top: 1rem;
+}
+
+.footer {
+  background-color: #111;
+  color: white;
+  padding-left: 5%;
+  padding-top: 3%;
+  padding-right: 5%;
+  font-size: 15px;
+  margin-top: 5%;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column .arre-button {
+  margin-top: 10px;
+  padding: 10px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.footer-images {
+  margin-top: 10px;
+
+  display: flex;
+  width: 50%;
+  height: 40%;
+}
+
+.footer-images img {
+  width: 50px;
+  height: 30px;
+  padding-top: 0px;
+  margin-top: 0px;
+  padding-left: 40%;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-bottom ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-contenido {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  width: 90%;
+  max-width: 400px;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: black;
+}
+
+.estrellas {
+  direction: rtl;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.estrellas input {
+  display: none;
+}
+
+.estrellas label {
+  font-size: 40px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.estrellas input:checked ~ label,
+.estrellas label:hover,
+.estrellas label:hover ~ label {
+  color: gold;
+}
+
+.cuadro {
+  font-size: 15px;
+  font-family: "Trebuchet MS";
+  background-color: #000000;
+  border: none;
+  color: white;
+}
+body {
+  width: 100%;
+}

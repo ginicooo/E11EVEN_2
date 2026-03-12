@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="inicio.css" />
+  </head>
+  
+ 
+<body>
+
+<script src="inicio.js"></script>
+   
+  <div class="fondo">
+  
+
+<div id="arribacabeza">
+      <button class="botones" >Mi Cuenta</button>
+
+     <a href="contacto.html"> <button class="botones">Contactanos</button></a>
+    </div>
+    <header>
+      <div>
+      <button style="background-color: #000000; border: none">
+          <a href="index.php">
+            <img id="logo" src="imagenes/123.png" alt="" />
+          </a>
+        </button>
+
+        </div>
+
+     
+
+ 
+    </header>
+
+
+
+  <form action="inicio.php" class="form-container"  method="POST">
+	<p class="title">Inicio de sesion</p>
+	<form class="form">
+		<div class="input-group">
+			<label for="username">E-mail</label>
+			<input type="text" name="email" id="username" placeholder="" required>
+		</div>
+		<div class="input-group">
+			<label for="password">Contraseña</label>
+	<input type="password" name="contrasena" id="clave" placeholder="Escribe tu clave" required>
+
+<div id="mostrarcontra">
+  <button id="toggleBtn" type="button" onclick="verClave(event)">SI</button>  
+<LABEL id="labdecontra">Desea Mostrar su contraseña</LABEL>
+</div>
+
+
+			<div class="forgot">
+				<a rel="noopener noreferrer" href="Contraseña.html" style="margin-top: 5%;">Olvidaste tu contraseña ?</a>
+			</div>
+		</div>
+   
+		<button type="submit" class="sign">  
+       Ingresar
+    </button>
+  
+	
+
+	
+	<p class="signup">No tenes cuenta?
+		<a rel="noopener noreferrer" href="Registro.html" class="">Registrarse</a>
+	</p>
+</form>
+
+
+</div>
+
+
+</body>
+
+
+</html>

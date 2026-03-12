@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Perfil - Tienda Fútbol</title>
+    <link rel="stylesheet" href="usuario.css" />
+  </head>
+  <body>
+    <div class="profile-container">
+      <div class="profile-header">
+        <label for="photo-input">
+          <img
+            id="profile-pic"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp2ByEFZQtcs-wLKXQfBT38PdpgN32si22FAwGCJhE62dMyURbV-PA-iNMZ44ky7Fy1Fk&usqp=CAU"
+            alt="Foto perfil"
+            class="profile-pic"
+          />
+        </label>
+        <input
+          type="file"
+          id="photo-input"
+          accept="image/*"
+          style="display: none"
+        />
+        <div>
+          <h2 id="username">Carlos Ramos</h2>
+          <p id="email">carlos@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="profile-section">
+        <h3>
+          Dirección<button class="editdireccion" onclick="editdirection()">
+            Editar Direccion
+          </button>
+        </h3>
+        <p id="address">Av. del Fútbol, 123 - Barcelona, España</p>
+      </div>
+
+      <div class="profile-section">
+        <h3>
+          Contraseña
+          <button class="forgotpassword" onclick="editpassword()">
+            Editar Contraseña
+          </button>
+        </h3>
+        <p id="password">******</p>
+      </div>
+
+      <div class="profile-section">
+        <h3>Historial de Pedidos</h3>
+        <ul id="order-history">
+          <li>Camiseta Real Madrid 2024 - Talla M</li>
+          <li>Camiseta Argentina 2022 - Talla L</li>
+          <li>Camiseta FC Barcelona 2023 - Talla M</li>
+        </ul>
+      </div>
+
+      <div class="profile-actions">
+        <a href="logout.php">
+          <button class="logout-btn">Cerrar Sesión</button></a
+        >
+      </div>
+    </div>
+
+    <script src="usuario.js"></script>
+  </body>
+</html>
